@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Our Love Movie ♡</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- MUSIQUE -->
+<audio id="background-music" loop preload="none">
+    <source data-src="assets/music/our-song.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-button" class="music-button" aria-label="Toggle music" hidden>
+    ♫
+</button>
+
+<!-- TICKET DE CINÉMA -->
+<section id="ticket-screen">
+    <div class="ticket" id="ticket">
+        <p class="eyebrow">♡ ZAZA PRODUCTIONS ♡</p>
+        <p class="small">EXCLUSIVE CINEMA INVITATION</p>
+
+        <h1>Our Love Movie</h1>
+        <p>A special premiere for my favorite person.</p>
+
+        <div class="ticket-details">
+            <div><small>GUEST</small><strong>JAD</strong></div>
+            <div><small>DATE</small><strong>30 NOV</strong></div>
+            <div><small>SEAT</small><strong>01 ♡</strong></div>
+        </div>
+
+        <form id="password-form">
+            <p>The name only I call you.</p>
+            <input type="password" id="password"
+                   placeholder="Enter your secret password..."
+                   aria-label="Secret password"
+                   autocomplete="off" required>
+
+            <button type="submit">Enter our movie ♡</button>
+            <p id="password-message" aria-live="polite"></p>
+        </form>
+
+        <div class="barcode"></div>
+        <p class="small">ONE TICKET · ONE LOVE · FOREVER</p>
+        <p class="small">30.11.2026</p>
+    </div>
+</section>
+
+<!-- INTRODUCTION -->
+<section id="intro-screen" hidden>
+    <div class="curtain curtain-left"></div>
+    <div class="curtain curtain-right"></div>
+    <div id="countdown"></div>
+
+    <div id="birthday-intro" hidden>
+        <p class="eyebrow">HAPPY BIRTHDAY, MY LOVE ♡</p>
+        <h1>In Every Lifetime,<br>You're Mine.</h1>
+        <p>One lifetime with you will never be enough.</p>
+        <button id="start-story">Discover your surprise ♡</button>
+    </div>
+</section>
+
+<!-- CONTENU PRINCIPAL -->
+<main id="main-content" hidden>
+
+    <nav>
+        <strong>Z & J ♡</strong>
+        <div class="nav-links">
+            <a href="#cake-section">Birthday</a>
+            <a href="#memories">Memories</a>
+            <a href="#just-for-you">For You</a>
+            <a href="#letter-section">Letter</a>
+            <a href="#wheel-section">Games</a>
+            <a href="#dream-life">Future</a>
+            <a href="#movie-section">Movie</a>
+        </div>
+    </nav>
+
+    <header class="hero" id="birthday-hero">
+        <p class="eyebrow">30 NOVEMBER 2026</p>
+        <h1>Happy Birthday,<br>My Bibou.</h1>
+        <p>Today is all about you, my love.</p>
+        <span class="big-heart">♡</span>
+    </header>
+
+    <header class="hero" id="everyday-hero" hidden>
+        <h1>Welcome home,<br>My Love.</h1>
+        <p>Come back whenever you want to feel a little closer, Bibou.</p>
+        <a class="hero-link" href="#memories">Explore our memories ♡</a>
+    </header>
+
+    <!-- GÂTEAU -->
+    <section class="section" id="cake-section">
+        <p class="eyebrow">ACT I</p>
+        <h2>Make a Wish</h2>
+        <p>Close your eyes and make your biggest wish.</p>
+
+        <div class="cake">
+            <div class="candles">
+                <div class="candle"><i class="flame"></i></div>
+                <div class="candle"><i class="flame"></i></div>
+                <div class="candle"><i class="flame"></i></div>
+                <div class="candle"><i class="flame"></i></div>
+                <div class="candle"><i class="flame"></i></div>
+            </div>
+            <div class="cake-top">Happy Birthday ♡</div>
+            <div class="cake-bottom">BIBOU</div>
+            <div class="cake-plate"></div>
+        </div>
+
+        <button id="light-candles">Light the candles</button>
+        <button id="microphone-button" class="outline" hidden>
+            🎤 Blow into your microphone
+        </button>
+        <button id="blow-button" class="outline" hidden>
+            Blow the candles
+        </button>
+
+        <p id="cake-message" aria-live="polite"></p>
+
+        <div id="birthday-boy" hidden>
+            <div class="dancing-boy" id="birthday-portrait" hidden>
+                <div class="party-hat">🎉</div>
+                <img id="birthday-photo" data-src="assets/photos/jad-face.jpg"
+                     alt="Birthday boy">
+                <div class="cartoon-body">🎀</div>
+                <div class="cartoon-legs">👞 👞</div>
+            </div>
+            <h3>Look at my handsome man.</h3>
+        </div>
+    </section>
+
+    <!-- SOUVENIRS -->
+    <section class="section pink-section" id="memories">
+        <p class="eyebrow">ACT II</p>
+        <h2>Our Favorite Memories</h2>
+        <p>Every moment with you deserves its own movie.</p>
+
+        <div class="poster-grid" id="poster-grid"></div>
+    </section>
+
+    <section class="section" id="just-for-you">
+        <h2>The Funny Part</h2>
+        <h3>Open When You Miss Me</h3>
+        <div class="love-notes" id="open-when"></div>
+        <h3 class="reasons-heading">Reasons Why I Love You</h3>
+        <div class="love-notes" id="love-reasons"></div>
+    </section>
+
+    <section class="section" id="letter-section">
+        <p class="eyebrow">ACT III</p>
+        <h2>A Letter to My Bibou</h2>
+
+        <div class="envelope" id="envelope">
+            <div class="envelope-flap"></div>
+            <div class="wax-seal">♥</div>
+            <span>To my Bibou</span>
+        </div>
+
+        <form id="letter-form">
+            <p>Who's your favorite plot twist?</p>
+            <input type="password" id="letter-password"
+                   placeholder="Secret password..."
+                   aria-label="Letter password" required>
+            <button type="submit">Open my letter ♡</button>
+            <p id="letter-message" aria-live="polite"></p>
+        </form>
+
+        <article id="love-letter" class="love-letter" hidden>
+            <h2>À mon Bibou, ❤️</h2>
+
+            <p>Joyeux anniversaire à mon Bibouuu !</p>
+
+            <p>Je suis tellement heureuse de t'avoir dans ma vie
+            et tellement fière de toi.</p>
+
+            <p>Aujourd'hui est un jour particulièrement précieux
+            pour moi, parce que c'est le jour où la personne
+            que j'aime est venue au monde.</p>
+
+            <p>J'aurais tellement aimé être à tes côtés, être
+            la première à te couvrir de bisous, te serrer fort
+            dans mes bras et te regarder souffler tes bougies.
+            Mais bon, malheureusement, la distance en a décidé
+            autrement.</p>
+
+            <p>Alors, malgré ça, j'ai voulu t'offrir quelque
+            chose d'unique, quelque chose que tu pourras garder
+            et retrouver chaque fois que je te manquerai.</p>
+
+            <p>Et ça, c'est ton premier mini-cadeau…
+            Le deuxième arrive, patienceeee !</p>
+
+            <p>Je voulais te souhaiter le plus merveilleux des
+            anniversaires, mon amour. T'es mon Bibou et je te
+            souhaite beaucoup, beaucoup, beaucoup de bonheur,
+            de réussite, une bonne santé, la réalisation de
+            tous tes rêves… et une seule femme, évidemment,
+            avec beaucoup de Zaza mood tous les jours,
+            BAHAHAHA.</p>
+
+            <p>T'es mon plot twist, albe. ❤️</p>
+
+            <p>Je t'aime, et j'espère être à tes côtés pour
+            chacun de tes prochains anniversaires, te voir
+            grandir, évoluer, réussir et devenir l'homme
+            que tu rêves d'être.</p>
+
+            <p>Tu es un morceau de mon cœur, mon amour.</p>
+
+            <p>Joyeux anniversaire, mon bébé.</p>
+
+            <p><strong>Dans cette vie et dans toutes les autres,
+            tu es à moi.</strong></p>
+
+            <p>Avec tout mon amour,</p>
+            <p class="signature">Ton Bibou. ♡</p>
+        </article>
+    </section>
+
+    <!-- ROUE DE L'AMOUR -->
+    <section class="section pink-section" id="wheel-section">
+        <p class="eyebrow">ACT IV</p>
+        <h2>The Love Wheel</h2>
+        <p>Feeling lucky, My Man?</p>
+
+        <div class="wheel-container">
+            <div class="wheel-pointer">▼</div>
+            <canvas id="love-wheel" width="600" height="600">
+                Love Wheel
+            </canvas>
+            <div class="wheel-center">♡</div>
+        </div>
+
+        <p id="spins-left"></p>
+        <button id="spin-button">Spin the wheel ♡</button>
+
+        <div id="wheel-result" aria-live="polite"></div>
+    </section>
+
+    <!-- NOTRE FUTUR -->
+    <section class="section" id="dream-life">
+        <p class="eyebrow">ACT V</p>
+        <h2>Our Dream Life</h2>
+        <p>A glimpse of the future I dream of with you.</p>
+
+        <div id="dream-grid" class="dream-grid"></div>
+
+        <p class="future-message">
+            This is the future I dream of with you, Inshallah. ❤️
+        </p>
+    </section>
+
+    <!-- MINI-FILM -->
+    <section class="section movie-section" id="movie-section">
+        <p class="eyebrow">ACT VI</p>
+        <h2>Our Love Movie</h2>
+        <p>Two souls. One story. A thousand memories.</p>
+
+        <div class="movie-frame">
+            <video id="love-movie"
+                   controls playsinline preload="none" hidden>
+                <source data-src="assets/videos/our-love-movie.mp4"
+                        type="video/mp4">
+                Your browser does not support this video.
+            </video>
+            <p id="movie-unavailable" class="media-note">Our movie is coming soon, Bibou.</p>
+        </div>
+
+        <p class="small">A ZAZA PRODUCTION</p>
+        <p>Starring Zaza & Jad ♡</p>
+    </section>
+
+    <!-- GÉNÉRIQUE FINAL -->
+    <footer class="credits">
+        <p class="eyebrow">A ZAZA PRODUCTION</p>
+        <h2>In Every Lifetime,<br>You're Mine.</h2>
+
+        <div class="credits-text">
+            <p>STARRING</p>
+            <h3>Zaza & Jad</h3>
+            <p>Directed by Zaza</p>
+            <p>Inspired by our love story</p>
+            <p>Made with endless love</p>
+        </div>
+
+        <p>Our movie doesn't end here.</p>
+        <p>The best scenes are yet to come…</p>
+
+        <h2 class="ending">To be continued… ♡</h2>
+        <p class="small">30.11.2026 — Forever & Always</p>
+
+        <button id="replay-button" class="outline">
+            Replay our story
+        </button>
+    </footer>
+
+</main>
+
+<!-- FENÊTRE DES SOUVENIRS -->
+<dialog id="chapter-dialog" aria-labelledby="chapter-title">
+    <button id="close-chapter" class="close-button"
+            aria-label="Close chapter">×</button>
+    <p id="chapter-number" class="eyebrow"></p>
+    <h2 id="chapter-title"></h2>
+    <p id="chapter-message"></p>
+    <div id="chapter-gallery"></div>
+    <button id="next-chapter">Next Chapter</button>
+</dialog>
+
+<!-- FENÊTRE POUR AGRANDIR LES PHOTOS -->
+<dialog id="image-dialog" aria-label="Our Dream Life photo">
+    <button id="close-image" class="close-button"
+            aria-label="Close photo">×</button>
+    <img id="large-image" alt="Our dream life">
+</dialog>
+
+<div id="effects" aria-hidden="true"></div>
+
+</body>
+</html>
